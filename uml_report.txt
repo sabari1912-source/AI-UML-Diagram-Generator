@@ -1,0 +1,43 @@
+AI UML DIAGRAM GENERATOR REPORT
+=============================================
+
+PROJECT DESCRIPTION:
+This is an E-Commerce System with User, Product, Order, and Payment classes. Users can register, login, search products, add products to cart, place orders, and make payments. Admins can manage products, view orders, and generate reports. The system interacts with a database for data storage.
+
+1. CLASS DIAGRAM
+Total Classes: 4
+
+Class: User
+Attributes: id, name
+Methods: get_id(), get_name(), set_name()
+
+Class: Product
+Attributes: id, name
+Methods: get_id(), get_name(), set_name()
+
+Class: Order
+Attributes: id, name
+Methods: get_id(), get_name(), set_name()
+
+Class: Payment
+Attributes: id, name
+Methods: get_id(), get_name(), set_name()
+
+Relationships:
+User -> Order (Association)
+Order -> Payment (Association)
+
+2. USE CASE DIAGRAM
+Actors: User, Admin
+Use Cases: Register, Login, Search, View, Manage, Generate, Report, Add, Pay, Place, Make
+
+3. SEQUENCE DIAGRAM
+Participants: User, System, Database
+User -> System: login()
+System -> Database: validateCredentials()
+Database -> System: returnResult()
+System -> User: displayResult()
+
+PROJECT STATUS: Completed
+
+Note: This is a rule-based educational prototype. Review extracted classes and relationships.
